@@ -1,0 +1,15 @@
+/.dart_tool/
+/.idea/
+/.git/
+/build/
+/coverage/
+/pubspec.lock
+/AGENTS.md
+/example/tester/
+/doc/api/
+*.iml
+*.log
+*.dll
+*.exe
+*.db*
+.env*
