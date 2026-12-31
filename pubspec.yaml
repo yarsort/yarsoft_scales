@@ -2,6 +2,8 @@ name: yarsoft_scales
 description: Windows retail scale drivers for Dart and Flutter with serial and TCP support for Promprylad, CAS AD, Technowagy and experimental CL5000 PLU exchange.
 version: 1.0.0
 homepage: https://yarsoft.com.ua/
+repository: https://github.com/yarsort/yarsoft_scales
+issue_tracker: https://github.com/yarsort/yarsoft_scales/issues
 platforms:
   windows:
 topics:
